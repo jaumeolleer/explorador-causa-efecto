@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190.55 841.89">
+<path d="M18,18 L1172.55,18 L1172.55,823.89 L18,823.89 Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M812.55,763.89 L1172.55,763.89 L1172.55,823.89 L812.55,823.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M812.55,790.89 L1172.55,790.89" fill="none" stroke="#000" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="820.55" y="775.89" font-family="DejaVu Sans, sans-serif" font-size="8.219" text-anchor="start" fill="#000">Explorador de causa-efecto — planta de ejemplo sintética</text>
+<text x="820.55" y="785.89" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="start" fill="#000">Proceso inventado: enfriador, depósito de producto, bomba de trasiego, aire de instrumentos</text>
+<text x="820.55" y="802.89" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="start" fill="#000">Hoja 2/2   ·   Rev. A   ·   2026-12-19</text>
+<text x="820.55" y="814.89" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="start" fill="#000">Ejemplo sintético · No usar para operar ni aislar</text>
+<path d="M200,278 L280,278 L280,322 L200,322 Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M208,278 L208,322" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M272,278 L272,322" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M208,295 L216,295 L220,305 L260,295 L264,305 L272,305" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="240" y="333" font-family="DejaVu Sans, sans-serif" font-size="8.219" text-anchor="middle" fill="#000">E-102</text>
+<rect data-tag="E-102" x="200" y="278" width="80" height="44" fill="none" stroke="none"><title>E-102</title></rect>
+<path d="M480,228 A40,8 0 0 1 560,228 L560,412 A40,8 0 0 1 480,412 Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="520" y="431" font-family="DejaVu Sans, sans-serif" font-size="8.219" text-anchor="middle" fill="#000">T-102</text>
+<rect data-tag="T-102" x="480" y="220" width="80" height="200" fill="none" stroke="none"><title>T-102</title></rect>
+<path d="M514,181 L526,181 L520,169 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M523,175 L525.5,172 L528,178 L530.5,172 L533,178" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="538" y="177" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="start" fill="#000">PSV-102</text>
+<rect data-tag="PSV-102" x="514" y="169" width="19" height="12" fill="none" stroke="none"><title>PSV-102</title></rect>
+<path d="M668,390 A12,12 0 1 0 692,390 A12,12 0 1 0 668,390 Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M674,383 L674,397 L688,390 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="680" y="412" font-family="DejaVu Sans, sans-serif" font-size="8.219" text-anchor="middle" fill="#000">P-102</text>
+<rect data-tag="P-102" x="668" y="378" width="24" height="24" fill="none" stroke="none"><title>P-102</title></rect>
+<path d="M718,374 A12,8 0 0 1 742,374 L742,406 A12,8 0 0 1 718,406 Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="730" y="425" font-family="DejaVu Sans, sans-serif" font-size="8.219" text-anchor="middle" fill="#000">F-102</text>
+<rect data-tag="F-102" x="718" y="366" width="24" height="48" fill="none" stroke="none"><title>F-102</title></rect>
+<path d="M724,384 L736,378" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M724,393 L736,387" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M724,402 L736,396" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M172,185 L188,195 L188,185 L172,195 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M180,190 L180,180" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M175,174 L185,174 L185,180 L175,180 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="180" y="206" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">XV-202</text>
+<rect data-tag="XV-202" x="172" y="174" width="16" height="21" fill="none" stroke="none"><title>XV-202</title></rect>
+<path d="M372,295 L388,305 L388,295 L372,305 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M380,300 L380,290" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M375,284 L385,284 L385,290 L375,290 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="380" y="316" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">XV-104</text>
+<rect data-tag="XV-104" x="372" y="284" width="16" height="21" fill="none" stroke="none"><title>XV-104</title></rect>
+<path d="M922,385 L938,395 L938,385 L922,395 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M930,390 L930,380" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M925,374 L935,374 L935,380 L925,380 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="930" y="406" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">XV-302</text>
+<rect data-tag="XV-302" x="922" y="374" width="16" height="21" fill="none" stroke="none"><title>XV-302</title></rect>
+<path d="M30,289 L79,289 L88,300 L79,311 L30,311 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="54.5" y="298.5" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">DE</text>
+<text x="54.5" y="305" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">HOJA 1</text>
+<path d="M92,179 L141,179 L150,190 L141,201 L92,201 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="116.5" y="188.5" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">SERVICIO</text>
+<text x="116.5" y="195" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">ENTRADA</text>
+<path d="M285,179 L334,179 L343,190 L334,201 L285,201 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="311" y="188.5" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">SERVICIO</text>
+<text x="311" y="195" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">RETORNO</text>
+<path d="M600,119 L649,119 L658,130 L649,141 L600,141 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="626" y="128.5" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">A</text>
+<text x="626" y="135" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">VENTEO</text>
+<path d="M990,379 L1039,379 L1048,390 L1039,401 L990,401 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1016" y="388.5" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">A</text>
+<text x="1016" y="395" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">EXPEDICIÓN</text>
+<path d="M294,345 A11,11 0 1 0 316,345 A11,11 0 1 0 294,345 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="305" y="342.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">TT</text>
+<text x="305" y="352.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">202</text>
+<rect data-tag="TT-202" x="294" y="334" width="22" height="22" fill="none" stroke="none"><title>TT-202</title></rect>
+<path d="M431,250 A14,14 0 1 0 459,250 A14,14 0 1 0 431,250 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="445" y="247.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">LSHH</text>
+<text x="445" y="257.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">102</text>
+<rect data-tag="LSHH-102" x="431" y="236" width="28" height="28" fill="none" stroke="none"><title>LSHH-102</title></rect>
+<path d="M431,355 A14,14 0 1 0 459,355 A14,14 0 1 0 431,355 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="445" y="352.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">LSLL</text>
+<text x="445" y="362.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">102</text>
+<rect data-tag="LSLL-102" x="431" y="341" width="28" height="28" fill="none" stroke="none"><title>LSLL-102</title></rect>
+<path d="M595,250 A11,11 0 1 0 617,250 A11,11 0 1 0 595,250 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="606" y="247.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">TT</text>
+<text x="606" y="257.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">102</text>
+<rect data-tag="TT-102" x="595" y="239" width="22" height="22" fill="none" stroke="none"><title>TT-102</title></rect>
+<path d="M595,300 A11,11 0 1 0 617,300 A11,11 0 1 0 595,300 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="606" y="297.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">LT</text>
+<text x="606" y="307.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">102</text>
+<rect data-tag="LT-102" x="595" y="289" width="22" height="22" fill="none" stroke="none"><title>LT-102</title></rect>
+<path d="M719,325 A11,11 0 1 0 741,325 A11,11 0 1 0 719,325 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="730" y="322.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">PDT</text>
+<text x="730" y="332.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">102</text>
+<rect data-tag="PDT-102" x="719" y="314" width="22" height="22" fill="none" stroke="none"><title>PDT-102</title></rect>
+<path d="M779,340 A11,11 0 1 0 801,340 A11,11 0 1 0 779,340 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="790" y="337.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">PT</text>
+<text x="790" y="347.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">102</text>
+<rect data-tag="PT-102" x="779" y="329" width="22" height="22" fill="none" stroke="none"><title>PT-102</title></rect>
+<path d="M849,340 A11,11 0 1 0 871,340 A11,11 0 1 0 849,340 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="860" y="337.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">FT</text>
+<text x="860" y="347.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">102</text>
+<rect data-tag="FT-102" x="849" y="329" width="22" height="22" fill="none" stroke="none"><title>FT-102</title></rect>
+<path d="M88,300 L200,300" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M280,300 L372,300" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M388,300 L480,300" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M520,220 L520,181" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M520,169 L520,130 L600,130" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560,390 L668,390" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692,390 L718,390" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M742,390 L922,390" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M938,390 L990,390" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150,190 L172,190" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M188,190 L218,190 L218,278" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M262,278 L262,190 L285,190" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M303.1,300 A1.9,1.9 0 1 0 306.9,300 A1.9,1.9 0 1 0 303.1,300 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M704.1,390 A1.9,1.9 0 1 0 707.9,390 A1.9,1.9 0 1 0 704.1,390 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M752.1,390 A1.9,1.9 0 1 0 755.9,390 A1.9,1.9 0 1 0 752.1,390 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M788.1,390 A1.9,1.9 0 1 0 791.9,390 A1.9,1.9 0 1 0 788.1,390 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M858.1,390 A1.9,1.9 0 1 0 861.9,390 A1.9,1.9 0 1 0 858.1,390 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M305,334 L305,300" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M459,250 L480,250" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M459,355 L480,355" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M595,250 L560,250" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M595,300 L560,300" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M724,336 L724,350 L706,350 L706,390" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M736,336 L736,350 L754,350 L754,390" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M790,351 L790,390" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M860,351 L860,390" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M146.5,300 L141.5,298.4 L141.5,301.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M244.5,300 L239.5,298.4 L239.5,301.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M295.5,300 L290.5,298.4 L290.5,301.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M342.5,300 L337.5,298.4 L337.5,301.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M432.5,300 L427.5,298.4 L427.5,301.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M612.5,390 L607.5,388.4 L607.5,391.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M774.5,390 L769.5,388.4 L769.5,391.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M827.5,390 L822.5,388.4 L822.5,391.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M897.5,390 L892.5,388.4 L892.5,391.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M967.5,390 L962.5,388.4 L962.5,391.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M520,197.5 L518.4,202.5 L521.6,202.5 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M562.5,130 L557.5,128.4 L557.5,131.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M162.5,190 L157.5,188.4 L157.5,191.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M218,237.5 L216.4,232.5 L219.6,232.5 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M262,232.5 L260.4,237.5 L263.6,237.5 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M277.5,190 L272.5,188.4 L272.5,191.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="144" y="292" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="middle" fill="#000">50-P-1006</text>
+<text x="430" y="292" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="middle" fill="#000">50-P-2001</text>
+<text x="825" y="382" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="middle" fill="#000">40-P-2002</text>
+<path d="M400,495 L920,495 L920,665 L400,665 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="410" y="509" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="start" fill="#000">PANEL DE CAMPO Y AIRE DE INSTRUMENTOS</text>
+<path d="M429,590 A11,11 0 1 0 451,590 A11,11 0 1 0 429,590 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="440" y="587.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">HS</text>
+<text x="440" y="597.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">001</text>
+<rect data-tag="HS-001" x="429" y="579" width="22" height="22" fill="none" stroke="none"><title>HS-001</title></rect>
+<text x="440" y="612" font-family="DejaVu Sans, sans-serif" font-size="5.753" text-anchor="middle" fill="#000">PARO DE EMERGENCIA</text>
+<path d="M494,590 A11,11 0 1 0 516,590 A11,11 0 1 0 494,590 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M494,590 L516,590" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="505" y="587.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">UA</text>
+<text x="505" y="597.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">002</text>
+<rect data-tag="UA-002" x="494" y="579" width="22" height="22" fill="none" stroke="none"><title>UA-002</title></rect>
+<text x="505" y="612" font-family="DejaVu Sans, sans-serif" font-size="5.753" text-anchor="middle" fill="#000">ALARMA COMÚN</text>
+<path d="M542,579 L591,579 L600,590 L591,601 L542,601 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="566.5" y="588.5" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">AIRE</text>
+<text x="566.5" y="595" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">AMBIENTE</text>
+<path d="M628,590 A12,12 0 1 0 652,590 A12,12 0 1 0 628,590 Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M634,582 L647,586 L647,594 L634,598 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="640" y="612" font-family="DejaVu Sans, sans-serif" font-size="8.219" text-anchor="middle" fill="#000">K-901</text>
+<rect data-tag="K-901" x="628" y="578" width="24" height="24" fill="none" stroke="none"><title>K-901</title></rect>
+<path d="M710,553 A20,8 0 0 1 750,553 L750,627 A20,8 0 0 1 710,627 Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="730" y="646" font-family="DejaVu Sans, sans-serif" font-size="8.219" text-anchor="middle" fill="#000">V-901</text>
+<rect data-tag="V-901" x="710" y="545" width="40" height="90" fill="none" stroke="none"><title>V-901</title></rect>
+<path d="M719,524 A11,11 0 1 0 741,524 A11,11 0 1 0 719,524 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="730" y="521.8" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">PT</text>
+<text x="730" y="531.2" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000">901</text>
+<rect data-tag="PT-901" x="719" y="513" width="22" height="22" fill="none" stroke="none"><title>PT-901</title></rect>
+<path d="M830,579 L879,579 L888,590 L879,601 L830,601 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="856" y="588.5" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">A</text>
+<text x="856" y="595" font-family="DejaVu Sans, sans-serif" font-size="6.164" text-anchor="middle" fill="#000">USUARIOS</text>
+<path d="M600,590 L628,590" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M652,590 L710,590" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M750,590 L830,590" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M730,535 L730,545" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M616.5,590 L611.5,588.4 L611.5,591.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M682.5,590 L677.5,588.4 L677.5,591.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M792.5,590 L787.5,588.4 L787.5,591.6 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M18,695.89 L380,695.89 L380,823.89 L18,823.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="28" y="707.89" font-family="DejaVu Sans, sans-serif" font-size="7.534" text-anchor="start" fill="#000">LEYENDA</text>
+<path d="M28,723.89 L56,723.89" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="725.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Línea de producto</text>
+<path d="M28,743.89 L56,743.89" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="745.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Línea de servicio</text>
+<path d="M28,763.89 L56,763.89" fill="none" stroke="#000" stroke-width="0.7" stroke-dasharray="4 2.5" />
+<text x="62" y="765.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Señal</text>
+<path d="M28,783.89 L56,783.89" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="785.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Conexión de instrumento</text>
+<path d="M44.5,803.89 L39.5,802.29 L39.5,805.49 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="805.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Sentido de flujo</text>
+<path d="M154,718.89 L170,728.89 L170,718.89 L154,728.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="162" y="739.89" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000" />
+<text x="182" y="725.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Válvula manual</text>
+<path d="M154,738.89 L170,748.89 L170,738.89 L154,748.89 Z" fill="#000" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="162" y="759.89" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000" />
+<text x="182" y="745.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Válvula cerrada</text>
+<path d="M154,757.89 L170,763.89 L154,769.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M170,757.89 L170,769.89" fill="none" stroke="#000" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+<text x="162" y="780.89" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000" />
+<text x="182" y="765.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Retención</text>
+<path d="M153,777.89 L171,777.89 L171,789.89 L153,789.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M157,787.89 L167,779.89" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="162" y="800.89" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000" />
+<text x="182" y="785.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Filtro</text>
+<path d="M154,805.89 L170,815.89 L170,805.89 L154,815.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M162,810.89 L162,798.89" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M156,798.89 A6,6 0 0 1 168,798.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="162" y="826.89" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000" />
+<text x="182" y="805.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Válvula de control</text>
+<path d="M272,731.89 L284,731.89 L278,719.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M281,725.89 L283.5,722.89 L286,728.89 L288.5,722.89 L291,728.89" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="296" y="727.89" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="start" fill="#000" />
+<text x="302" y="725.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Válvula de seguridad</text>
+<path d="M280.1,743.89 A1.9,1.9 0 1 0 283.9,743.89 A1.9,1.9 0 1 0 280.1,743.89 Z" fill="#000" stroke="#000" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="302" y="745.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Punto de unión</text>
+<path d="M274,764.89 L290,774.89 L290,764.89 L274,774.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M282,769.89 L282,759.89" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M277,753.89 L287,753.89 L287,759.89 L277,759.89 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="282" y="785.89" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="middle" fill="#000" />
+<text x="302" y="765.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Válvula de corte</text>
+<path d="M274,787.89 A8,8 0 1 0 290,787.89 A8,8 0 1 0 274,787.89 Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M278,782.557 L286.667,785.223 L286.667,790.557 L278,793.223 Z" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="282" y="805.89" font-family="DejaVu Sans, sans-serif" font-size="8.219" text-anchor="middle" fill="#000" />
+<text x="302" y="791.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Compresor</text>
+<path d="M276,810.89 A6,8 0 0 1 288,810.89 L288,812.89 A6,8 0 0 1 276,812.89 Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="282" y="831.89" font-family="DejaVu Sans, sans-serif" font-size="8.219" text-anchor="middle" fill="#000" />
+<path d="M279,809.64 L285,807.39" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M279,813.015 L285,810.765" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M279,816.39 L285,814.14" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="302" y="811.89" font-family="DejaVu Sans, sans-serif" font-size="5.479" text-anchor="start" fill="#000">Filtro de cartucho</text>
+<text x="400" y="752" font-family="DejaVu Sans, sans-serif" font-size="6.849" text-anchor="start" fill="#000">NOTAS</text>
+<text x="400" y="764" font-family="DejaVu Sans, sans-serif" font-size="5.753" text-anchor="start" fill="#000">1. Diagrama de ejemplo sintético: proceso inventado, sin relación con ninguna planta.</text>
+<text x="400" y="774" font-family="DejaVu Sans, sans-serif" font-size="5.753" text-anchor="start" fill="#000">2. Continúa la hoja 1 (DE HOJA 1). Las válvulas cerradas se dibujan rellenas.</text>
+<text x="400" y="784" font-family="DejaVu Sans, sans-serif" font-size="5.753" text-anchor="start" fill="#000">3. HS-001 y UA-002 no llevan señales dibujadas: sus relaciones están en la matriz de causa-efecto.</text>
+<text x="400" y="794" font-family="DejaVu Sans, sans-serif" font-size="5.753" text-anchor="start" fill="#000">4. PT-901 mide la presión del depósito de aire V-901, que alimenta los actuadores de las válvulas XV.</text>
+<text x="400" y="804" font-family="DejaVu Sans, sans-serif" font-size="5.753" text-anchor="start" fill="#000">5. Esta hoja no sirve para operar ni para aislar equipos.</text>
+</svg>

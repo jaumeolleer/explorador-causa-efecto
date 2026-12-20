@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explorador de causa-efecto — demo</title>
+<meta name="description" content="Una matriz causa-efecto sintética leída fuera del navegador, comprobada con reglas fijas y revisada a mano: busca una causa, sus efectos y la cita de cada enlace.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="index">
+<header class="top">
+<p class="kicker">Planta de ejemplo sintética · rev A</p>
+<h1>Explorador de causa-efecto</h1>
+<p class="lede">Una <b>única matriz sintética</b> hecha por nosotros (Excel y PDF) y una descripción escrita de los enclavamientos.
+La lectura con IA se hizo <b>fuera del navegador</b> y su resultado está <b>revisado a mano</b>: unas reglas fijas comprobaron tags y citas; después, una primera pasada del asistente
+confirmada por el autor. Lo que ves es el resultado de esa revisión.</p>
+<p class="safety">Ejemplo sintético. Lógica candidata, no protección validada: no verifica funciones de seguridad ni el comportamiento de ningún PLC y no genera lógica de control. En una planta real, contrasta siempre con la documentación aprobada. Nunca para pruebas de disparo, puenteos ni consignaciones.</p>
+<p class="meta"><a href="como-se-hizo.html">Cómo se hizo, recuentos y límites</a> · <a class="dpid" href="https://jaumeolleer.github.io/dynamic-pid/">Misma planta, otra vista: Dynamic P&amp;ID</a></p>
+</header>
+<div id="cap" class="cap" aria-live="polite"></div>
+<div class="tools">
+<div class="search">
+<label for="q">Buscar un tag o una palabra</label>
+<input id="q" type="search" autocomplete="off" placeholder="LSHH-102, XV-301, nivel…" aria-controls="q-results">
+<ul id="q-results" class="results" hidden></ul>
+</div>
+</div>
+<div class="viewbar" role="tablist" aria-label="Vistas">
+<button type="button" role="tab" id="tab-matriz" aria-controls="vista-matriz" aria-selected="true">Matriz</button>
+<button type="button" role="tab" id="tab-planta" aria-controls="vista-planta" aria-selected="false">Planta</button>
+</div>
+<main class="grid" id="main">
+<div class="views" id="views">
+<section id="vista-matriz" role="tabpanel" aria-labelledby="tab-matriz">
+<h2 id="h-matriz" class="sr">Matriz causa-efecto (filas: causas, columnas: efectos)</h2>
+<div class="paper">
+<p class="paper-t">Matriz causa-efecto <span class="sub">(filas: causas · columnas: efectos)</span></p>
+<div class="mwrap" id="mwrap"><table class="m" id="matrix"><caption class="sr">Matriz causa-efecto de la planta de ejemplo</caption></table></div>
+</div>
+<div class="clist" id="clist" aria-label="Causas"></div>
+</section>
+<section id="vista-planta" role="tabpanel" aria-labelledby="tab-planta" hidden>
+<h2 id="h-planta" class="sr">Planta de ejemplo con enclavamientos</h2>
+<div class="ptools">
+<div class="tabs" role="tablist" id="tabs" aria-label="Hojas de la planta"></div>
+<button type="button" id="trip" class="trip" aria-pressed="false" disabled>Disparar</button>
+</div>
+<p class="psum" id="psum"></p>
+<p class="meta" id="pnotes"></p>
+<div class="sheets" id="sheets">
+<div class="sheet" data-sheet="1"><img src="assets/sheet1.svg" alt="Hoja 1 de la planta de ejemplo sintética"><svg class="ov" id="ov1" viewBox="0 0 1190.55 841.89" aria-hidden="true"></svg></div>
+<div class="sheet" data-sheet="2"><img src="assets/sheet2.svg" alt="Hoja 2 de la planta de ejemplo sintética"><svg class="ov" id="ov2" viewBox="0 0 1190.55 841.89" aria-hidden="true"></svg></div>
+</div>
+</section>
+</div>
+<div class="side" id="side">
+<aside id="detalle" aria-live="polite" aria-labelledby="h-detalle">
+<h2 id="h-detalle" class="sr">Detalle</h2>
+<div id="detail"></div>
+</aside>
+<aside class="legendcard" id="leyenda" aria-labelledby="h-ley">
+<h2 id="h-ley">Leyenda</h2>
+<p class="lg-matriz"><b>Matriz.</b> P parar · I inhibir el arranque · C cerrar · A abrir · AL alarma.
+<span class="k k-ok">A✓</span> confirmado · <span class="k k-pend">A?</span> pendiente · <span class="k k-conf">P|I</span> dos lecturas distintas.</p>
+<p class="lg-planta"><b>Planta.</b> Cada icono dice qué hace el objeto; los números enlazan con la lista del panel; ámbar discontinuo = pendiente.</p>
+<ul class="ilegend lg-planta" id="ilegend" aria-label="Iconos"></ul>
+<p><b>Rearme.</b> <i>manual</i>: lo rearma una persona, desde el SCADA o con un pulsador local · <i>auto</i>: se rearma solo al normalizarse.</p>
+<p class="tiny">Es una representación de la matriz, no una simulación.</p>
+</aside>
+</div>
+</main>
+<section class="strip" aria-label="Recuentos">
+<h2 class="sr">Recuentos medidos</h2>
+<ul class="counts" aria-label="Recuentos medidos">
+<li><span class="n" data-count="truth_links">75</span><span class="l">enlaces que debía encontrar (la solución, escrita a mano antes)</span></li>
+<li><span class="n" data-count="correct">75</span><span class="l">enlaces que la IA leyó bien, antes de revisar</span></li>
+<li><span class="n" data-count="missing">0</span><span class="l">enlaces que se le escaparon</span></li>
+<li class="warn"><span class="n" data-count="citations_verified">58/75</span><span class="l">citas que el programa pudo comprobar solo</span></li>
+<li><span class="n" data-count="silent_errors">0</span><span class="l">fallos que nadie vio</span></li>
+<li><span class="n" data-count="discrepancies">3</span><span class="l">contradicciones puestas a propósito, y detectadas</span></li>
+<li><span class="n" data-count="pdf_xlsx_agreement">74/74</span><span class="l">enlaces iguales en el PDF y en el Excel</span></li>
+<li><span class="n" data-count="manual_edits">0</span><span class="l">correcciones hechas a mano</span></li>
+<li class="warn"><span class="n" data-count="pending">7</span><span class="l">dudas que quedan abiertas a propósito</span></li>
+</ul>
+<p class="meta">Medido solo sobre este ejemplo inventado, en la primera ejecución: no vale como promedio general. Revisado: primera pasada del asistente, confirmada por el autor.
+<a href="como-se-hizo.html">Qué significa cada número</a>.</p>
+</section>
+<section id="cobertura" class="panel" aria-labelledby="h-cob">
+<h2 id="h-cob">Cobertura</h2>
+<div class="cov" id="cov"></div>
+</section>
+<section id="hallazgos" class="panel" aria-labelledby="h-hall">
+<h2 id="h-hall">Hallazgos y pendientes</h2>
+<p class="note">Las tres discrepancias están <b>puestas a propósito</b> para enseñar qué pasa cuando las fuentes no cuadran. Ninguna se corrigió en silencio.</p>
+<div id="findings"></div>
+</section>
+<footer class="foot">
+<p class="note">Cada enlace lleva su cita (celda de Excel, posición en el PDF, frase del texto). No se sube nada: esta página no lee archivos tuyos.</p>
+<p class="safety">Ejemplo sintético. Lógica candidata, no protección validada: no verifica funciones de seguridad ni el comportamiento de ningún PLC y no genera lógica de control. En una planta real, contrasta siempre con la documentación aprobada. Nunca para pruebas de disparo, puenteos ni consignaciones.</p>
+<p class="meta"><a href="como-se-hizo.html">Cómo se hizo</a> · <a class="dpid" href="https://jaumeolleer.github.io/dynamic-pid/">Misma planta, otra vista: Dynamic P&amp;ID</a></p>
+</footer>
+<script src="data/sample.js"></script>
+<script src="data/plant.js"></script>
+<script src="js/util.js"></script>
+<script src="js/explore.js"></script>
+<script src="js/flow.js"></script>
+<script src="js/focus.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/matrix.js"></script>
+<script src="js/plant.js"></script>
+<script src="js/panels.js"></script>
+<script src="js/app.js"></script>
+<script src="js/cine.js"></script>
+<script src="js/cinema.js"></script>
+</body></html>

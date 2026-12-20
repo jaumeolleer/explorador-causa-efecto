@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cómo se hizo — Explorador de causa-efecto</title>
+<meta name="description" content="Qué entró, qué hizo la IA fuera del navegador, qué comprobaron las reglas fijas, qué revisó una persona, los números medidos y los límites.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="como-se-hizo">
+<header class="top">
+<p class="kicker">Explorador de causa-efecto</p>
+<h1>Cómo se hizo</h1>
+<p class="lede">Una <b>única matriz sintética</b> hecha por nosotros; la IA propuso la lectura <b>fuera del navegador</b>; reglas fijas comprobaron tags y citas;
+una persona revisó el resultado. Lo que ves en la <a href="index.html">demo</a> es el resultado de esa revisión.</p>
+<p class="safety">Ejemplo sintético. Lógica candidata, no protección validada: no verifica funciones de seguridad ni el comportamiento de ningún PLC y no genera lógica de control. En una planta real, contrasta siempre con la documentación aprobada. Nunca para pruebas de disparo, puenteos ni consignaciones.</p>
+<p class="meta"><a href="index.html">Volver a la matriz</a> · <a class="dpid" href="https://jaumeolleer.github.io/dynamic-pid/">Misma planta, otra vista: Dynamic P&amp;ID</a></p>
+</header>
+<section class="strip" aria-label="Recuentos">
+<h2>Los números</h2>
+<ul class="counts" aria-label="Recuentos medidos">
+<li><span class="n" data-count="truth_links">75</span><span class="l">enlaces que debía encontrar (la solución, escrita a mano antes)</span></li>
+<li><span class="n" data-count="correct">75</span><span class="l">enlaces que la IA leyó bien, antes de revisar</span></li>
+<li><span class="n" data-count="missing">0</span><span class="l">enlaces que se le escaparon</span></li>
+<li class="warn"><span class="n" data-count="citations_verified">58/75</span><span class="l">citas que el programa pudo comprobar solo</span></li>
+<li><span class="n" data-count="silent_errors">0</span><span class="l">fallos que nadie vio</span></li>
+<li><span class="n" data-count="discrepancies">3</span><span class="l">contradicciones puestas a propósito, y detectadas</span></li>
+<li><span class="n" data-count="pdf_xlsx_agreement">74/74</span><span class="l">enlaces iguales en el PDF y en el Excel</span></li>
+<li><span class="n" data-count="manual_edits">0</span><span class="l">correcciones hechas a mano</span></li>
+<li class="warn"><span class="n" data-count="pending">7</span><span class="l">dudas que quedan abiertas a propósito</span></li>
+</ul>
+<p class="meta">Todos medidos por un script, comparando lo propuesto con una verdad escrita a mano <b>antes</b> de la primera lectura. Primera ejecución; otras
+<span data-count="runs">3</span> ejecuciones iguales dieron los mismos enlaces en las tres fuentes (<span data-count="stability">74/74</span> por fuente).
+Es una demostración dentro de la familia: una sola matriz, nuestro generador, nuestra instrucción y la misma mano en los tres.</p>
+</section>
+<main class="doc">
+<section>
+<h2>Qué entró</h2>
+<p>Una matriz de <b>24 causas por 19 efectos</b> con <span data-count="truth_links">75</span> enlaces, inventada por nosotros sobre una planta sintética de dos hojas
+(68 tags genéricos). Existe en tres formas: una hoja de Excel (sin fórmulas ni macros), el mismo contenido en un PDF ancho y una descripción escrita de los enclavamientos,
+con frases numeradas (T1 a T18). Nada procede de una planta, cliente o proveedor real.</p>
+</section>
+<section>
+<h2>Qué hizo la IA</h2>
+<p>La lectura con IA, revisado a mano después, se hizo <b>fuera del navegador</b>, una vez por fuente (Excel, PDF y texto), con un modelo de lenguaje de propósito general, sin herramientas y aislado de nuestros archivos (solo veía la entrada).
+La instrucción le pedía transcribir literalmente: un tag que no existe se copia tal cual y se marca; nunca se «arregla» por otro parecido. La salida cruda se guardó sin tocar.
+Cada enlace propuesto trae causa, efecto, acción, umbral, rearme y su cita. Todo el trabajo de lectura acabó antes de publicar: esta página no ejecuta ninguna IA.</p>
+<p>La instrucción y las reglas se desarrollaron <b>solo</b> con otra matriz inventada, más pequeña (8 × 6), y se congelaron (con huella sha256) antes de mirar esta.</p>
+</section>
+<section>
+<h2>Qué comprobaron las reglas fijas</h2>
+<ul>
+<li>que cada tag exista en el dibujo de la planta;</li>
+<li>que la celda, la posición en el PDF o la frase citadas contengan de verdad la marca y estén en la fila y la columna que dicen;</li>
+<li>que cada causa tenga una condición de rearme escrita;</li>
+<li>que la matriz y el texto digan lo mismo para cada par, y que el PDF y el Excel coincidan;</li>
+<li>que toda celda marcada tenga un enlace propuesto (si no, se marca como omitido).</li>
+</ul>
+<p>Citas reconocidas por las reglas: <b data-count="citations_verified">0/0</b>. En Excel (<span data-count="xlsx_citations">74/74</span>) y en PDF (<span data-count="pdf_citations">74/74</span>)
+las reglas reconocieron todas; en el texto, <span data-count="text_citations">57/74</span>: las <span data-count="text_citation_misses">17</span> citas que fallan son frases de alarma («suena…»)
+que la regla congelada no tenía en su vocabulario. Las reglas no se cambiaron (estaban congeladas): se anotó el fallo y se leyeron esas frases a mano.</p>
+</section>
+<section>
+<h2>Qué hizo la persona y su asistente</h2>
+<p>Primera pasada del asistente, confirmada por el autor. El «asistente» es el asistente personal de IA del autor, distinto del modelo que hizo la lectura: leyó cada enlace contra los documentos de origen (no contra la verdad), registró cada cambio, y el autor confirmó el resultado.
+Quedaron <span data-count="confirmed">68</span> enlaces confirmados, <span data-count="manual_edits">0</span> correcciones y <span data-count="pending">7</span> enlaces pendientes
+<b>a propósito</b>. La página nunca los muestra como confirmados.</p>
+<p>La verdad la escribió la misma mano que generó la matriz y la instrucción: por eso es una demostración dentro de la familia, no una prueba independiente.</p>
+</section>
+<section>
+<h2>Resultado frente a la verdad</h2>
+<table class="plain">
+<thead><tr><th>Fuente</th><th>Propuestas correctas</th><th>Citas reconocidas</th></tr></thead>
+<tbody>
+<tr><td>Excel</td><td><span data-count="xlsx_correct">74/74</span></td><td><span data-count="xlsx_citations">74/74</span></td></tr>
+<tr><td>PDF</td><td><span data-count="pdf_correct">74/74</span></td><td><span data-count="pdf_citations">74/74</span></td></tr>
+<tr><td>Texto</td><td><span data-count="text_correct">74/74</span></td><td><span data-count="text_citations">57/74</span></td></tr>
+</tbody></table>
+<p>Unidas, las tres fuentes dan <span data-count="proposed">75</span> enlaces propuestos: <span data-count="correct">75</span> correctos, <span data-count="wrong_action">0</span> con la acción cambiada,
+<span data-count="extra">0</span> de más, <span data-count="missing">0</span> omitidos y <span data-count="silent_errors">0</span> errores que nadie marcara.
+Marcados para revisar: <span data-count="flagged">24/75</span>. El texto no repite cada celda de la matriz, así que no se mide el umbral contra él.</p>
+</section>
+<section>
+<h2>Las tres discrepancias puestas a propósito</h2>
+<p>Pusimos tres, y solo tres; las reglas las encontraron las tres:</p>
+<ol>
+<li><b>D1</b> · un efecto sobre un tag que no existe en la planta (XV-305);</li>
+<li><b>D2</b> · una causa sin condición de rearme escrita (TT-202);</li>
+<li><b>D3</b> · la matriz dice «parar» donde el texto dice «inhibir arranque» (LSLL-102 sobre P-102).</li>
+</ol>
+<p>Cualquier otro aviso de las reglas se cuenta como hallado, no como puesto: <span data-count="findings_count">29</span> avisos en total en la primera ejecución, de ellos
+<span data-count="text_citation_misses">17</span> son las citas de texto ya explicadas.</p>
+</section>
+<section>
+<h2>La planta y los enclavamientos sobre el dibujo</h2>
+<p>Las dos hojas de la planta las genera nuestro código. El <b>grafo de tuberías</b> (qué une cada tramo y en qué sentido va el producto) se derivó de esa misma geometría
+y se comprobó con un script y con hechos escritos a mano: <b>no se extrajo de un PDF</b>.</p>
+<p>Al pulsar un objeto (una bomba, una válvula) se ve qué lo enclava y por qué, con los datos del enlace revisado: causa, umbral, retardo, rearme y la cita.
+Al elegir una causa, el dibujo se atenúa y se iluminan solo los objetos implicados, cada uno con un icono (cierra, para, inhibe, abre, alarma); al pulsar «Disparar» se cierran
+las válvulas que la matriz manda cerrar y, en rojo discontinuo, se marcan los tramos que quedan aguas abajo de un cierre. «Sin aporte» solo dice eso. Los enlaces pendientes se dibujan en ámbar discontinuo y no cambian nada en el dibujo.</p>
+<p>Es una <b>representación de la matriz, no una simulación</b>: no calcula caudales, inventarios ni tiempos.</p>
+</section>
+<section>
+<h2>Límites</h2>
+<ul>
+<li>Un único ejemplo sintético, hecho por nosotros: no hay evidencia sobre otras matrices.</li>
+<li>No se ha probado con matrices reales ni con hojas escaneadas o trazadas a mano; solo con un Excel y un PDF generados.</li>
+<li>No lee tus archivos: no hay subida, ni servidor, ni IA en el navegador.</li>
+<li>No es una validación: no comprueba ninguna función de seguridad ni a ningún PLC.</li>
+<li>Los números describen este ejemplo, no una tasa general.</li>
+<li>La planta dibujada no es un modelo del proceso: solo muestra los enlaces de la matriz sobre el dibujo.</li>
+</ul>
+</section>
+</main>
+<footer class="foot">
+<p class="safety">Ejemplo sintético. Lógica candidata, no protección validada: no verifica funciones de seguridad ni el comportamiento de ningún PLC y no genera lógica de control. En una planta real, contrasta siempre con la documentación aprobada. Nunca para pruebas de disparo, puenteos ni consignaciones.</p>
+<p class="meta"><a href="index.html">Volver a la matriz</a> · <a class="dpid" href="https://jaumeolleer.github.io/dynamic-pid/">Misma planta, otra vista: Dynamic P&amp;ID</a></p>
+</footer>
+</body></html>
