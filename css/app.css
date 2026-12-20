@@ -137,6 +137,7 @@ ul.cits li{padding:1px 0}
 .trip:disabled{opacity:.45;cursor:not-allowed;border-color:var(--rule)}
 .sheets .sheet{position:relative;max-width:min(100%,calc((100vh - 130px) * 1.414));min-width:0;border:1px solid var(--rule);background:#080d13}
 .sheets .sheet.off{display:none}
+.vzctl{display:none}
 .sheet img{display:block;width:100%;height:auto;filter:invert(1) brightness(.92)}
 .sheet .ov{position:absolute;left:0;top:0;width:100%;height:100%}
 .ov{user-select:none;-webkit-user-select:none}
@@ -224,7 +225,7 @@ body[data-demo][data-view="planta"] .foot{display:none}
   #detalle{overflow:visible}
   .counts{grid-template-columns:repeat(3,1fr)}
 }
-@media (max-width:700px){
+@media (max-width:700px),(pointer:coarse) and (max-height:520px){
   h1{font-size:24px}
   .top,.strip,.tools,.viewbar,.grid,.panel,.doc,.foot{padding-left:14px;padding-right:14px}
   .counts{grid-template-columns:repeat(2,1fr)}
@@ -240,16 +241,24 @@ body[data-demo][data-view="planta"] .foot{display:none}
   .clist .t{font-size:16px}
   .clist .n{font:600 12px var(--mono);color:#150c28;background:var(--accent);border-radius:10px;padding:1px 9px;white-space:nowrap}
   .clist .d{grid-column:1/-1;font-size:13.5px;line-height:1.35}
-  .ptools{scroll-margin-top:58px;flex-wrap:nowrap;gap:8px;position:sticky;top:58px;z-index:20;background:var(--paper);padding:8px 0;margin:0;border-bottom:1px solid var(--rule)}
+  .ptools{scroll-margin-top:58px;flex-wrap:nowrap;gap:8px;padding:8px 0;margin:0}
   .tabs button,.trip{min-height:42px;font-size:15px;padding:6px 11px;white-space:nowrap}
   .tabs{gap:6px}
   .trip{margin-left:auto;padding:6px 14px}
-  .psum{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0;padding:10px 12px;background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);font-size:14px;line-height:1.4}
+  .psum{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0;padding:10px 12px;background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);font-size:14px;line-height:1.4}
   .psum>b{flex:0 0 100%;font:700 17px var(--mono)}
   .psum .gbtn{min-height:40px;padding:6px 14px;border-radius:20px;font-size:15px}
-  .sheets{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;margin:0 -14px;padding:0 14px 6px;scroll-snap-type:x proximity;border-top:1px solid var(--rule-soft)}
-  .sheets .sheet{width:1500px;min-width:1500px;max-width:none}
-  #pnotes:not(:empty)::after{content:" Desliza el plano de lado o amplíalo con dos dedos.";color:var(--accent)}
+  .sheets{position:relative;overflow:hidden;height:62vh;min-height:300px;touch-action:none;border:1px solid var(--rule);background:#080d13;margin:0}
+  .sheets .sheet{position:absolute;left:0;top:0;width:100%;min-width:0;max-width:none;border:0;transform-origin:0 0;will-change:transform}
+  .vzctl{display:flex;position:absolute;right:8px;bottom:8px;z-index:5;display:flex;gap:6px}
+  .vzctl button{min-width:42px;min-height:42px;padding:0 10px;border:1px solid var(--accent);border-radius:21px;background:rgba(11,17,24,.88);color:var(--ink);font:700 16px var(--sans)}
+  #pnotes:not(:empty)::after{content:" Arrastra para mover, pellizca para ampliar.";color:var(--accent)}
+}
+@media (pointer:coarse) and (max-height:520px){
+  .viewbar{position:static;height:auto}
+  .viewbar button{padding:7px 10px}
+  .sheets{height:calc(100vh - 70px);height:calc(100dvh - 70px);min-height:240px}
+  .ptools{scroll-margin-top:0}
 }
 @media print{.tools,.tabs,.viewbar{display:none}body{background:#fff;color:#000}}
 details.tech{margin:6px 0 0}

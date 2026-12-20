@@ -18,7 +18,7 @@
         hover: null, group: null, play: false };
     var refs = {};
     var q = document.getElementById("q");
-    var narrow = window.matchMedia("(max-width: 700px)");
+    var narrow = window.matchMedia("(max-width: 700px), (pointer: coarse) and (max-height: 520px)");
     var tripBtn = document.getElementById("trip");
     var hasPts = {};
     var KIND_TEXT = { close: ["cierra", "cierran"], stop: ["para", "paran"], inhibit: ["inhibe el arranque", "inhiben el arranque"], open: ["abre", "abren"], alarm: ["suena", "suenan"] };
@@ -154,27 +154,184 @@
         }
     }
 
-    function centerPlant() {
+    var vz = { k: 1, x: 0, y: 0, kfit: 1 };
+    var pts = {};
+    var pinch = null;
+
+    function vzBox() {
         var box = document.getElementById("sheets");
         var sheet = box.querySelector(".sheet:not(.off)");
-        var els, x0 = Infinity, x1 = -Infinity, r, b, mid;
-        if (demoMode || !narrow.matches || cur.view !== "planta" || !sheet || !cur.sel) {
+        return { box: box, sheet: sheet };
+    }
+
+    function vzApply() {
+        var o = vzBox();
+        var cw, ch, w, h;
+        if (!o.sheet) {
             return;
         }
-        els = sheet.querySelectorAll(".ring,.pipe-dark,.pipe-lit");
-        Array.prototype.forEach.call(els, function (e) {
-            r = e.getBoundingClientRect();
-            if (r.width || r.height) {
-                x0 = Math.min(x0, r.left);
-                x1 = Math.max(x1, r.right);
+        if (!narrow.matches) {
+            o.sheet.style.transform = "";
+            return;
+        }
+        cw = o.box.clientWidth;
+        ch = o.box.clientHeight;
+        w = o.sheet.offsetWidth * vz.k;
+        h = o.sheet.offsetHeight * vz.k;
+        vz.x = w <= cw ? (cw - w) / 2 : Math.min(40, Math.max(cw - w - 40, vz.x));
+        vz.y = h <= ch ? (ch - h) / 2 : Math.min(40, Math.max(ch - h - 40, vz.y));
+        o.sheet.style.transform = "translate(" + vz.x + "px," + vz.y + "px) scale(" + vz.k + ")";
+    }
+
+    function vzZoomAt(k2, px, py) {
+        var k = Math.min(6, Math.max(vz.kfit, k2));
+        vz.x = px - (px - vz.x) * k / vz.k;
+        vz.y = py - (py - vz.y) * k / vz.k;
+        vz.k = k;
+        vzApply();
+    }
+
+    function vzFit(target) {
+        var o = vzBox();
+        var cw, ch, W, H, x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, pad = 36, k;
+        if (!o.sheet || !narrow.matches) {
+            vzApply();
+            return;
+        }
+        o.sheet.style.transform = "none";
+        cw = o.box.clientWidth;
+        ch = o.box.clientHeight;
+        W = o.sheet.offsetWidth;
+        H = o.sheet.offsetHeight;
+        vz.kfit = Math.min(1, ch / H);
+        vz.k = vz.kfit;
+        vz.x = 0;
+        vz.y = 0;
+        if (target && cur.sel) {
+            var sr = o.sheet.getBoundingClientRect();
+            Array.prototype.forEach.call(o.sheet.querySelectorAll(".ring,.pipe-dark,.pipe-lit"), function (e) {
+                var r = e.getBoundingClientRect();
+                if (r.width || r.height) {
+                    x0 = Math.min(x0, r.left - sr.left);
+                    y0 = Math.min(y0, r.top - sr.top);
+                    x1 = Math.max(x1, r.right - sr.left);
+                    y1 = Math.max(y1, r.bottom - sr.top);
+                }
+            });
+            if (x0 !== Infinity) {
+                k = Math.min(cw / (x1 - x0 + 2 * pad), ch / (y1 - y0 + 2 * pad));
+                var cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, rc = o.sheet.querySelector(".ring.r-cause");
+                if (k < 1.9) {
+                    k = 1.9;
+                    if (rc) {
+                        var rr = rc.getBoundingClientRect();
+                        cx = rr.left - sr.left + rr.width / 2;
+                        cy = rr.top - sr.top + rr.height / 2;
+                    }
+                }
+                k = Math.min(3.2, Math.max(vz.kfit, k));
+                vz.k = k;
+                vz.x = cw / 2 - cx * k;
+                vz.y = ch / 2 - cy * k;
             }
-        });
-        if (x0 === Infinity) {
+        }
+        vzApply();
+    }
+
+    function centerPlant() {
+        if (demoMode || cur.view !== "planta") {
             return;
         }
-        b = box.getBoundingClientRect();
-        mid = (x0 + x1) / 2 - b.left + box.scrollLeft;
-        box.scrollTo({ left: Math.max(0, mid - box.clientWidth / 2), behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+        window.requestAnimationFrame(function () { vzFit(true); });
+    }
+
+    function vzInit() {
+        var box = document.getElementById("sheets");
+        var moved = false;
+        var last = null;
+        var ctl = U.el("div", "vzctl");
+        [["+", "Acercar", function () { vzZoomAt(vz.k * 1.5, box.clientWidth / 2, box.clientHeight / 2); }],
+            ["\u2212", "Alejar", function () { vzZoomAt(vz.k / 1.5, box.clientWidth / 2, box.clientHeight / 2); }],
+            ["Ver todo", "Ver toda la hoja", function () { vzFit(false); }],
+            ["Ajustar", "Ajustar a lo afectado", function () { vzFit(true); }]].forEach(function (d) {
+            var b = U.button("", d[0], d[2]);
+            b.setAttribute("aria-label", d[1]);
+            ctl.appendChild(b);
+        });
+        box.appendChild(ctl);
+        box.addEventListener("pointerdown", function (ev) {
+            if (!narrow.matches || ev.target.closest(".vzctl")) {
+                return;
+            }
+            if (ev.pointerType === "mouse") {
+                pts = {};
+            }
+            pts[ev.pointerId] = { x: ev.clientX, y: ev.clientY };
+            moved = false;
+            last = null;
+            pinch = null;
+        });
+        box.addEventListener("pointermove", function (ev) {
+            var ids = Object.keys(pts), p = pts[ev.pointerId], b, d, c, dx, dy;
+            if (!narrow.matches || !p) {
+                return;
+            }
+            b = box.getBoundingClientRect();
+            if (ids.length >= 2) {
+                var a2 = pts[ids[0]], b2 = pts[ids[1]];
+                p.x = ev.clientX;
+                p.y = ev.clientY;
+                d = Math.hypot(a2.x - b2.x, a2.y - b2.y);
+                c = { x: (a2.x + b2.x) / 2 - b.left, y: (a2.y + b2.y) / 2 - b.top };
+                if (pinch && pinch.d > 0 && d > 0) {
+                    vzZoomAt(vz.k * d / pinch.d, c.x, c.y);
+                    vz.x += c.x - pinch.c.x;
+                    vz.y += c.y - pinch.c.y;
+                    vzApply();
+                }
+                pinch = { d: d, c: c };
+                moved = true;
+                return;
+            }
+            dx = ev.clientX - p.x;
+            dy = ev.clientY - p.y;
+            if (!moved && Math.hypot(dx, dy) < 7) {
+                return;
+            }
+            moved = true;
+            p.x = ev.clientX;
+            p.y = ev.clientY;
+            vz.x += dx;
+            vz.y += dy;
+            vzApply();
+        });
+        function up(ev) {
+            delete pts[ev.pointerId];
+            pinch = null;
+            if (moved && !Object.keys(pts).length) {
+                window.setTimeout(function () { moved = false; }, 0);
+            }
+        }
+        window.addEventListener("pointerup", up);
+        window.addEventListener("pointercancel", up);
+        box.addEventListener("click", function (ev) {
+            if (moved) {
+                ev.stopPropagation();
+                ev.preventDefault();
+            }
+        }, true);
+        box.addEventListener("wheel", function (ev) {
+            var b;
+            if (!narrow.matches) {
+                return;
+            }
+            ev.preventDefault();
+            b = box.getBoundingClientRect();
+            vzZoomAt(vz.k * (ev.deltaY < 0 ? 1.2 : 1 / 1.2), ev.clientX - b.left, ev.clientY - b.top);
+        }, { passive: false });
+        document.getElementById("tabs").addEventListener("click", function () { window.setTimeout(function () { vzFit(true); }, 30); });
+        window.addEventListener("resize", function () { vzFit(true); });
+        narrow.addEventListener("change", function () { vzFit(true); });
     }
 
     function setView(view) {
@@ -237,6 +394,7 @@
         cur.play = cur.trip;
         cur.group = null;
         render();
+        centerPlant();
     });
 
     if (demoMode) {
@@ -255,5 +413,6 @@
         });
     }
     render();
-    window.setTimeout(centerPlant, 60);
+    vzInit();
+    window.setTimeout(function () { if (demoMode) { vzFit(false); } else { centerPlant(); } }, 60);
 }());
