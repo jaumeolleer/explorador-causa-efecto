@@ -118,7 +118,7 @@
         D.causes.forEach(function (cause) {
             var n = (idx.byCause[cause.tag] || []).length;
             var btn = U.button("", null, function () { onCause(cause.tag); });
-            U.add(btn, U.el("span", "t", cause.tag), U.el("span", "d", cause.desc + " · " + n + (n === 1 ? " efecto" : " efectos")));
+            U.add(btn, U.el("span", "t", cause.tag), U.el("span", "n", n + (n === 1 ? " efecto" : " efectos")), U.el("span", "d", cause.desc));
             buttons[cause.tag] = btn;
             container.appendChild(btn);
         });
